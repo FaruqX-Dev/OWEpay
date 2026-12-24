@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # owe_pay
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# OWEpay
+OWEpay is a Flutter web-based debt tracking app
+>>>>>>> 34cf2806866b458a91aac5928c71d6126b7c3bb6

@@ -25,6 +25,15 @@ class _NavShellState extends State<NavShell> {
               children: [
                 NavigationRail(
                   extended: true,
+                  leading: Padding(
+                    padding: const EdgeInsets.symmetric(vertical: 16),
+                    child: Image.asset(
+                      'assets/images/owepay_logo.png',
+                      height: 48,
+                      fit: BoxFit.contain,
+                      semanticLabel: 'OwePay',
+                    ),
+                  ),
                   selectedIndex: index,
                   onDestinationSelected: _go,
                   destinations: [
